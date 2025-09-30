@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Management Portfolio</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: url("bg1.jpeg") ;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            background-size: 100% 100%;
+        }
+        header {
+            background: #f8f9fa;
+            padding: 20px;
+            text-align: center;
+            border-bottom: 1px solid #ddd;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2em;
+        }
+        nav ul {
+            list-style: none;
+            padding: 0;
+        }
+        nav ul li {
+            display: inline;
+            margin: 0 10px;
+        }
+        nav ul li a {
+            text-decoration: none;
+            color: #007bff;
+        }
+        section {
+            padding: 20px;
+        }
+        .services, .portfolio {
+            margin-bottom: 40px;
+        }
+        .services h2, .portfolio h2 {
+            border-bottom: 2px solid #007bff;
+            padding-bottom: 10px;
+        }
+        .portfolio .item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+        .portfolio img {
+            max-width: 100%;
+            height: auto;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+        .contact-form {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        .contact-form input, .contact-form textarea {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 10px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+        .contact-form button {
+            background: #007bff;
+            color: #fff;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        footer {
+            background: #f8f9fa;
+            padding: 10px;
+            text-align: center;
+            border-top: 1px solid #ddd;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Event Management Portfolio</h1>
+        <nav>
+            <ul>
+                  <li><a href="homepage.html">Home</a></li>
+                 <li><a href="aboutpage.html">About Us</a></li>
+                <li><a href="servicespage.html">Services</a></li>
+                <li><a href="recentactivitypage.html">Portfolio</a></li>
+                <li><a href="contactpage.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+       <section id="portfolio" class="portfolio">
+        <h2>Our Portfolio</h2>
+        <div class="item">
+            <img src="img2.jpeg" width='200' height='200'>
+            <h1>Wedding Event Management Services:</h1>
+            <p><h3>At Celebrate Karo, we specialize in crafting magical weddings that reflect your love story and personal style. Our dedicated team ensures every detail of your wedding is flawlessly executed, allowing you to savor each moment of your special day without worry. Let us turn your wedding dreams into reality with our exceptional event management services. Contact us today to start planning the wedding of your dreams!</p></h3>
+        </div>
+        <div class="item">
+            <img src="img3.jpeg" width='200' height='200'>
+            <h1>Birthday Event Management Services:</h1>
+            <p><h3>Celebrate your special day with a birthday party that's as unique as you are! At Celebrate Karo, we specialize in creating unforgettable birthday experiences, whether you are marking a milestone or simply enjoying another year. Our team takes care of every detail to ensure your celebration is fun, festive, and stress-free. Make your birthday unforgettable with our expert event management services. Contact us today to start planning a celebration that will be remembered for years to come!</p></h3>
+        </div>
+        <div class="item">
+            <img src="img4.jpeg" width='200' height='200'>
+            <h1>College Event Management Services:</h1>
+            <p><h3>At Celebrate Karo, we excel in orchestrating vibrant and memorable college events that bring students, faculty, and alumni together. Our comprehensive event management services ensure every college function�from social gatherings and academic conferences to themed parties and formal ceremonies�is a success. Transform your college events into memorable occasions with our expert management services. Contact us today to start planning an event that will leave a lasting impression on your campus community!</p></h3>
+        </div>
+        <div class="item">
+            <img src="img5.jpeg" width='200' height='200'>
+            <h1>Seminar Event Management Services:</h1>
+            <p><h3>At Celebrate Karo, we specialize in delivering expertly managed seminars that provide valuable insights and foster professional growth. Whether you're hosting a small workshop or a large conference, our comprehensive seminar management services ensure a seamless and impactful experience for all attendees. Make your seminar a success with our expert management services. Contact us today to start planning an event that delivers valuable insights and leaves a lasting impression on your attendees!</p></h3>
+        </div>
+        <div class="item">
+            <img src="img6.jpeg" width='200' height='200'>
+            <h1>Private Party Event Management Services:</h1>
+            <p><h3>At Celebrate Karo, we specialize in crafting personalized and unforgettable private parties that cater to your unique tastes and preferences. Whether you are celebrating a milestone birthday, an anniversary, or simply hosting a gathering with friends and family, our comprehensive event management services ensure a seamless and enjoyable experience. Make your private party an unforgettable event with our expert management services. Contact us today to start planning a celebration that you and your guests will cherish for years to come!</p></h3>
+        </div>
+    </section>
+    
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <form class="contact-form">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+    
+    <footer>
+        <p>&copy; 2025 Event Management Portfolio. All rights reserved.</p>
+    </footer>
+</body>
+</html>

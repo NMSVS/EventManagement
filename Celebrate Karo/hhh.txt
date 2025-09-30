@@ -1,0 +1,204 @@
+<html>
+<head>
+<title>
+outfits for bride&groom 
+</title>
+</head>
+<body>
+<table border="2">
+<tr>
+<td>
+<img src="h2.jpeg" width="300" height="300"><br>
+<h3>
+->Bride:Black wear<br>
+->Groom:White frock<br>
+->Size-S,M,L,Xl,XXl,XXXL</h3>
+<h1><p>Price: Rs.11,000</p><br></h1>
+ <form action="/process-order" method="post">
+<button type="submit" class="buy-button">Buy Now</button><br>
+</form>
+</td>
+<td>
+<img src="h3.jpeg" width="300" height="300"><br>
+<h3>
+->Bride:classic wear<br>
+->Groom: red lehanga<br>
+->Size:S,M,L,Xl,XXl,XXXL</h3>
+<h1><p>Price:Rs.11,500</p><br></h1>
+ <form action="/process-order" method="post">
+<button type="submit" class="buy-button">Buy Now</button>
+</form>
+</td>
+<td>
+<img src="h4.jpeg" width="300" height="300">
+<h3>
+->Bride:classic wear<br>
+->Groom: red lehanga<br>
+->Size:S,M,L,Xl,XXl,XXXL</h3>
+<h1><p>Price: Rs.14,000</p><br></h3>
+ <form action="/process-order" method="post">
+<button type="submit" class="buy-button">Buy Now</button>
+</form>
+</td>
+<td>
+<img src="h5.jpeg" width="300" height="300">
+<h3>
+->Bride:classic wear<br>
+->Groom: pink lehanga<br>
+->Size:S,M,L,Xl,XXl,XXXL</h3>
+<h1><p>Price:Rs.13,000</p><br></h1>
+ <form action="/process-order" method="post">
+<button type="submit" class="buy-button">Buy Now</button>
+</form>
+</td>
+<td>
+<img src="h6.jpeg" width="300" height="300">
+<h3>
+->Bride:classic wear<br>
+->Groom:red saree<br>
+->Size:S,M,L,Xl,XXl,XXXL</h3>
+<h1><p>Price:Rs.12,000</p><br></h1>
+ <form action="/process-order" method="post">
+<button type="submit" class="buy-button">Buy Now</button>
+</form>
+</td>
+</tr>
+<tr>
+<td>
+<img src="h7.jpeg" width="300" height="300">
+<h3>
+->Bride:classic wear<br>
+->Groom:red leganga<br>
+->Size:S,M,L,Xl,XXl,XXXL</h3>
+<h1><p>Price: Rs.17,000</p><br></h1>
+ <form action="/process-order" method="post">
+<button type="submit" class="buy-button">Buy Now</button>
+</form>
+</td>
+<td>
+<img src="h8.jpeg" width="300" height="300">
+<h3>
+->Bride:classic wear<br>
+->Groom:white saree<br>
+->Size:S,M,L,Xl,XXl,XXXL</h3>
+<h1><p>Price:Rs.15,999</p><br></h1>
+ <form action="/process-order" method="post">
+<button type="submit" class="buy-button">Buy Now</button>
+</form>
+</td>
+<td>
+<img src="h9.jpeg" width="300" height="300">
+<h3>
+->Bride:classic wear<br>
+->Groom:green saree<br>
+->Size:S,M,L,Xl,XXl,XXXL</h3>
+<h1><p>Price:Rs.12,399</p><br></h1>
+ <form action="/process-order" method="post">
+<button type="submit" class="buy-button">Buy Now</button>
+</form>
+</td>
+<td>
+<img src="h10.jpeg" width="300" height="300">
+<h3>
+->Bride:classic wear<br>
+->Groom:pinl&green saree<br>
+->Size:S,M,L,Xl,XXl,XXXL</h3>
+<h1><p>Price: Rs.18,000</p><br></h1>
+ <form action="/process-order" method="post">
+<button type="submit" class="buy-button">Buy Now</button>
+</form>
+</td>
+<td>
+<img src="h11.jpeg" width="300" height="300">
+<h3>
+->Bride:classic wear<br>
+->Groom:pink leganga<br>
+->Size:S,M,L,Xl,XXl,XXXL</h3>
+<h1><p>Price: Rs.19,000</p><br></h1>
+ <form action="/process-order" method="post">
+<button type="submit" class="buy-button">Buy Now</button>
+</form>
+</td>
+</tr>
+<tr>
+<td>
+<img src="h12.jpeg" width="300" height="300">
+<h3>
+->Bride:classic wear<br>
+->Groom:red saree<br>
+->Size:S,M,L,Xl,XXl,XXXL</h3>
+<h1><p>Price:Rs.10,000</p><br></h1>
+ <form action="/process-order" method="post">
+<button type="submit" class="buy-button">Buy Now</button>
+</form>
+</td>
+<td>
+<img src="h13.jpeg" width="300" height="300">
+<h3>
+->Bride:classic wear<br>
+->Groom:pink leganga<br>
+->Size:S,M,L,Xl,XXl,XXXL</h3>
+<h1><p>Price: Rs.15,500</p><br></h1>
+ <form action="/process-order" method="post">
+<button type="submit" class="buy-button">Buy Now</button>
+</form>
+</td>
+<td>
+<img src="h14.jpeg" width="300" height="300">
+<h3>
+->Bride:classic wear<br>
+->Groom:pink leganga<br>
+->Size:S,M,L,Xl,XXl,XXXL</h3>
+<h1><p>Price:Rs.18,500</p><br></h1>
+ <form action="/process-order" method="post">
+<button type="submit" class="buy-button">Buy Now</button>
+</form>
+</td>
+<td>
+<img src="h15.jpeg" width="300" height="300">
+<h3>->Bride:classic wear<br>
+->Groom: red lehanga<br>
+->Size:S,M,L,Xl,XXl,XXXL</h3>
+<h1><p>Price: Rs.15,599</p><br></h1>
+ <form action="/process-order" method="post">
+<button type="submit" class="buy-button">Buy Now</button>
+</form>
+</td>
+<td>
+<img src="h16.jpeg" width="300" height="300">
+<h3>->Bride:classic wear<br>
+->Groom: red lehanga<br>
+->Size:S,M,L,Xl,XXl,XXXL</h3>
+<h1><p>Price:Rs.16,900</p><br></h1>
+ <form action="/process-order" method="post">
+<button type="submit" class="buy-button">Buy Now</button>
+</form>
+</td>
+
+</tr>
+</table>
+<style>
+.product {
+            border: 1px solid #ddd;
+            padding: 20px;
+            margin: 20px;
+            max-width: 300px;
+        }
+        .buy-button {
+            background-color: #28a745;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
+            font-size: 16px;
+            margin: 10px 0;
+            cursor: pointer;
+        }
+        .buy-button:hover {
+            background-color: #218838;
+        }
+</style>
+</body>
+</html>

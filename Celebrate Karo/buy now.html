@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Booking | Celebrate Karo</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-image: url('back1.jpeg');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+    }
+
+    .navbar {
+      background-color: rgba(34, 34, 34, 0.9);
+      padding: 10px 20px;
+      text-align: center;
+    }
+
+    .navbar a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .navbar a:hover {
+      color: #ff4d6d;
+    }
+
+    .booking-container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: calc(100vh - 60px);
+      padding: 20px;
+    }
+
+    .booking-form-box {
+      background: rgba(255, 255, 255, 0.95);
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0px 6px 15px rgba(0, 0, 0, 0.3);
+      width: 400px;
+    }
+
+    .booking-form-box h1 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .booking-form-box input,
+    .booking-form-box select,
+    .booking-form-box textarea,
+    .booking-form-box button {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      font-size: 14px;
+    }
+
+    .booking-form-box button {
+      background: #ff4b5c;
+      color: white;
+      border: none;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .booking-form-box button:hover {
+      background: #ff2e44;
+    }
+  </style>
+</head>
+<body>
+  <div class="navbar">
+    <a href="servicespage.html">Services</a>
+    <a href="Buy now.html">Buy now</a>
+    <a href="loginpage.html">Login</a>
+    <a href="contactpage.html">Contact</a>
+  </div>
+
+  <div class="booking-container">
+    <div class="booking-form-box">
+      <h1>Book Your Event</h1>
+      <form id="bookingForm">
+        <input type="text" id="fullName" placeholder="Full Name" required />
+        <input type="email" id="email" placeholder="Email Address" required />
+        <input type="tel" id="phone" placeholder="Phone Number" required />
+        <select id="eventType" required>
+          <option value="">Select Event Type</option>
+          <option>Birthday</option>
+          <option>Wedding</option>
+          <option>Corporate Seminar</option>
+          <option>College Event</option>
+        </select>
+        <input type="date" id="eventDate" required />
+        <textarea id="details" placeholder="Additional Details" rows="4"></textarea>
+        <button type="submit">Submit Booking</button>
+      </form>
+    </div>
+  </div>
+
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/10.3.1/firebase-app.js";
+    import { getDatabase, ref, push, set } from "https://www.gstatic.com/firebasejs/10.3.1/firebase-database.js";
+    import { getAuth, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/10.3.1/firebase-auth.js";
+
+    const firebaseConfig = {
+      apiKey: "AIzaSyC7_NO9z-PrzDdK31JdmPi-XmrzWDZ5nSg",
+      authDomain: "event-management-ffdee.firebaseapp.com",
+      databaseURL: "https://event-management-ffdee-default-rtdb.firebaseio.com",
+      projectId: "event-management-ffdee",
+      storageBucket: "event-management-ffdee.appspot.com",
+      messagingSenderId: "746361314871",
+      appId: "1:746361314871:web:b4001cb28b4c6ae317a9b2",
+      measurementId: "G-L4S8L4VSYE"
+    };
+
+    // Initialize Firebase
+    const app = initializeApp(firebaseConfig);
+    const database = getDatabase(app);
+    const auth = getAuth(app);
+
+    const form = document.getElementById("bookingForm");
+
+    let currentUser = null;
+
+    // Check login state
+    onAuthStateChanged(auth, (user) => {
+      if (user) {
+        currentUser = user;
+        // Optional: pre-fill email
+        document.getElementById("email").value = user.email;
+      } else {
+        alert("You must log in to make a booking.");
+        window.location.href = "loginpage.html";
+      }
+    });
+
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+
+      if (!currentUser) {
+        alert("Please log in to submit booking.");
+        return;
+      }
+
+      const fullName = document.getElementById("fullName").value;
+      const email = document.getElementById("email").value;
+      const phone = document.getElementById("phone").value;
+      const eventType = document.getElementById("eventType").value;
+      const eventDate = document.getElementById("eventDate").value;
+      const details = document.getElementById("details").value;
+
+      // Store booking under logged-in user's UID
+      const newBookingRef = push(ref(database, "bookings/" + currentUser.uid));
+
+      set(newBookingRef, {
+        fullName,
+        email,
+        phone,
+        eventType,
+        eventDate,
+        details
+      })
+      .then(() => {
+        alert("Booking submitted successfully!");
+        form.reset();
+      })
+      .catch((error) => {
+        alert("Error storing booking: " + error.message);
+      });
+    });
+  </script>
+</body>
+</html>
